@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  commitos:
+    image: commitos:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: commitos
+    hostname: commitos
+    stdin_open: true
+    tty: true
+    privileged: true
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /home:/mnt/host-home:ro
+    environment:
+      - TERM=xterm-256color
+      - SHELL=/bin/bash
+    networks:
+      - commitos-net
+
+networks:
+  commitos-net:
+    driver: bridge

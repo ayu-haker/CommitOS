@@ -1,0 +1,11 @@
+PRETTY_NAME="CommitOS 1.0.0"
+NAME="CommitOS"
+VERSION_ID="1.0.0"
+VERSION="1.0.0 (DevOps Edition)"
+VERSION_CODENAME=commitos
+ID=commitos
+ID_LIKE=ubuntu
+HOME_URL="https://commitos.dev"
+SUPPORT_URL="https://commitos.dev/support"
+BUG_REPORT_URL="https://commitos.dev/bugs"
+LOGO=commitos

@@ -1,0 +1,25 @@
+╔══════════════════════════════════════════════════════════╗
+║              ██████╗ ██████╗ ███╗   ███╗ ██████╗        ║
+║             ██╔════╝██╔═══██╗████╗ ████║██╔═══██╗       ║
+║             ██║     ██║   ██║██╔████╔██║██║   ██║       ║
+║             ██║     ██║   ██║██║╚██╔╝██║██║   ██║       ║
+║             ╚██████╗╚██████╔╝██║ ╚═╝ ██║╚██████╔╝       ║
+║              ╚═════╝ ╚═════╝ ╚═╝     ╚═╝ ╚═════╝        ║
+║                                                          ║
+║            DevOps Ready Operating System                 ║
+║                    Version 1.0.0                         ║
+╚══════════════════════════════════════════════════════════╝
+
+  Welcome to CommitOS - Your DevOps Hub
+  ==================================================
+  Tools Installed:
+    Container:     Docker, Docker-Compose, Kind
+    Orchestration: kubectl, Helm, K9s, Istio, ArgoCD
+    IaC:           Terraform, Packer, Ansible
+    CI/CD:         Jenkins, Atlantis
+    Security:      Trivy, Grype, Vault, Consul
+    Cloud:         AWS CLI, Azure CLI, GCP SDK, eksctl
+    Languages:     Python3, Node.js, Java
+  ==================================================
+  User: commitos   Password: commitos
+  ==================================================

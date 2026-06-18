@@ -1,0 +1,10 @@
+releases/*.iso
+image/*.iso
+iso-build/output/
+*.img
+*.qcow2
+*.vmdk
+*.vdi
+.DS_Store
+__pycache__/
+*.pyc
